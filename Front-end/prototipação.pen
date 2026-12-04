@@ -1,0 +1,4493 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "pyXS1",
+          "x": 0,
+          "y": 0,
+          "name": "Login / Cadastro",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$bg",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ipaT2",
+              "x": 0,
+              "y": 0,
+              "name": "Atmospheric Cyberpunk Art",
+              "width": 620,
+              "height": 900,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "qNgSQ",
+              "x": 0,
+              "y": 0,
+              "name": "Art Vignette",
+              "width": 620,
+              "height": 900,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#130F4000",
+                    "position": 0
+                  },
+                  {
+                    "color": "#130F40CC",
+                    "position": 0.55
+                  },
+                  {
+                    "color": "#130F40FF",
+                    "position": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "id": "eR7bY",
+              "x": 24,
+              "y": 340,
+              "name": "Vertical Marginal Text",
+              "rotation": 270,
+              "fill": "$muted",
+              "content": "// NEURAL ACCESS TERMINAL — SECTOR 07",
+              "fontFamily": "$mono",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 3
+            },
+            {
+              "type": "frame",
+              "id": "PqHLR",
+              "x": 56,
+              "y": 96,
+              "name": "Left Editorial Content",
+              "width": 508,
+              "layout": "vertical",
+              "gap": 18,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "hJOmq",
+                  "name": "System Tag",
+                  "fill": "$acid",
+                  "content": "▲  SYS.AUTH / GATEWAY 09",
+                  "fontFamily": "$mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "h1euvR",
+                  "name": "Brand Title",
+                  "fill": "$text",
+                  "textGrowth": "fixed-width",
+                  "width": 239,
+                  "content": "Riot!",
+                  "lineHeight": 0.85,
+                  "fontFamily": "$display",
+                  "fontSize": 112,
+                  "fontWeight": "bold",
+                  "letterSpacing": -5
+                },
+                {
+                  "type": "text",
+                  "id": "PHc15",
+                  "name": "Brand Subtitle",
+                  "fill": "$muted",
+                  "content": "REVIEWS FROM THE UNDERCITY",
+                  "fontFamily": "$mono",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 4
+                },
+                {
+                  "type": "text",
+                  "id": "ht8AT",
+                  "name": "Editorial Line",
+                  "fill": "#FFFFFFCC",
+                  "textGrowth": "fixed-width",
+                  "width": 420,
+                  "content": "Onde a cultura cyberpunk é avaliada, arquivada e transmitida.",
+                  "lineHeight": 1.35,
+                  "fontFamily": "$display",
+                  "fontSize": 22,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FgVFz",
+              "x": 620,
+              "y": 0,
+              "name": "Auth Terminal",
+              "width": 820,
+              "height": 900,
+              "fill": "$bg",
+              "layout": "vertical",
+              "gap": 22,
+              "padding": [
+                104,
+                96
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ctmr7",
+                  "name": "Terminal Header",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t5EqmH",
+                      "name": "Terminal Kicker",
+                      "fill": "$acid",
+                      "content": "SECURE UPLINK // 01",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "CbjyX",
+                      "name": "Terminal Title",
+                      "fill": "$text",
+                      "content": "ENTRAR NO SISTEMA",
+                      "fontFamily": "$display",
+                      "fontSize": 42,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "V1obZ3",
+                      "name": "Terminal Detail",
+                      "fill": "$muted",
+                      "content": "Autentique seu codinome para acessar o arquivo.",
+                      "fontFamily": "$mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OcQzQ",
+                  "name": "CODINOME Field",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qp3kS",
+                      "name": "CODINOME Label",
+                      "fill": "$muted",
+                      "content": "CODINOME",
+                      "fontFamily": "$mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fhGwj",
+                      "name": "CODINOME Input",
+                      "width": "fill_container",
+                      "height": 54,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ArsoN",
+                          "name": "CODINOME Value",
+                          "fill": "$text",
+                          "content": "netrunner_01",
+                          "fontFamily": "$mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cPlwy",
+                  "name": "E-MAIL Field",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BUPwE",
+                      "name": "E-MAIL Label",
+                      "fill": "$muted",
+                      "content": "E-MAIL",
+                      "fontFamily": "$mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "A1fYsa",
+                      "name": "E-MAIL Input",
+                      "width": "fill_container",
+                      "height": 54,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FVKrD",
+                          "name": "E-MAIL Value",
+                          "fill": "$text",
+                          "content": "user@nightcity.net",
+                          "fontFamily": "$mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "R9LHC9",
+                  "name": "SENHA Field",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A0YonN",
+                      "name": "SENHA Label",
+                      "fill": "$muted",
+                      "content": "SENHA",
+                      "fontFamily": "$mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mBH29",
+                      "name": "SENHA Input",
+                      "width": "fill_container",
+                      "height": 54,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "O6acy",
+                          "name": "SENHA Value",
+                          "fill": "$muted",
+                          "content": "••••••••••••",
+                          "fontFamily": "$mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P4bq9x",
+                  "name": "Access Button",
+                  "width": "fill_container",
+                  "height": 58,
+                  "fill": "$acid",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R1bTj",
+                      "name": "Access Label",
+                      "fill": "#130F40",
+                      "content": "ESTABELECER CONEXÃO  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 13,
+                      "fontWeight": "bold",
+                      "letterSpacing": 3
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E1Gam",
+                  "name": "Auth Footer",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rbqWo",
+                      "name": "Register Link",
+                      "fill": "$muted",
+                      "content": "NOVO ACESSO / CADASTRO",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "CQg3N",
+                      "name": "Recovery Link",
+                      "fill": "$acid",
+                      "content": "ESQUECEU A SENHA?",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oSQaJ",
+          "x": 1540,
+          "y": 0,
+          "name": "Home Showcase",
+          "clip": true,
+          "width": 1440,
+          "height": 1160,
+          "fill": "$bg",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "hhawh",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Artwork",
+              "width": 1440,
+              "height": 830,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "generated.png",
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "J5soy",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Vignette",
+              "width": 1440,
+              "height": 830,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#130F4033",
+                    "position": 0
+                  },
+                  {
+                    "color": "#130F4099",
+                    "position": 0.42
+                  },
+                  {
+                    "color": "#130F40FF",
+                    "position": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "id": "XUUDc",
+              "x": 64,
+              "y": 40,
+              "name": "HUD Navigation",
+              "width": 1312,
+              "height": 48,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OuaOO",
+                  "name": "Nav Brand",
+                  "fill": "$text",
+                  "content": "NEO/NOIR",
+                  "fontFamily": "$mono",
+                  "fontSize": 18,
+                  "fontWeight": "bold",
+                  "letterSpacing": 4
+                },
+                {
+                  "type": "frame",
+                  "id": "nK3DU",
+                  "name": "Nav Links",
+                  "gap": 34,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ToUJ6",
+                      "name": "Nav HOME",
+                      "fill": "$acid",
+                      "content": "HOME",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "wQVpB",
+                      "name": "Nav DASHBOARD",
+                      "fill": "$muted",
+                      "content": "DASHBOARD",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "gGL5E",
+                      "name": "Nav REGISTRAR",
+                      "fill": "$muted",
+                      "content": "REGISTRAR",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "S0xdPF",
+                      "name": "Nav REVIEWS",
+                      "fill": "$muted",
+                      "content": "REVIEWS",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "O1DhFu",
+                      "name": "Nav FEED",
+                      "fill": "$muted",
+                      "content": "FEED",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "vRAAo",
+                  "name": "Nav User",
+                  "fill": "$muted",
+                  "content": "USER // NETRUNNER_01",
+                  "fontFamily": "$mono",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OmcVu",
+              "x": 80,
+              "y": 340,
+              "name": "Hero Content",
+              "width": 853,
+              "height": 424,
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jK0cH",
+                  "name": "Slide Kicker",
+                  "fill": "$acid",
+                  "content": "▲  01 / 05  —  ANIME // 2022",
+                  "fontFamily": "$mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 4
+                },
+                {
+                  "type": "text",
+                  "id": "z7tv8K",
+                  "name": "Hero Title",
+                  "fill": "$text",
+                  "textGrowth": "fixed-width",
+                  "width": 880,
+                  "content": "CyberPunk EdgeRunners.",
+                  "lineHeight": 0.88,
+                  "fontFamily": "$display",
+                  "fontSize": 92,
+                  "fontWeight": "bold",
+                  "letterSpacing": -4
+                },
+                {
+                  "type": "text",
+                  "id": "xxj9f",
+                  "name": "Hero Subtitle",
+                  "fill": "$muted",
+                  "content": "TRIGGER / STUDIO — 10 EPISÓDIOS — DISTOPIA",
+                  "fontFamily": "$mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "frame",
+                  "id": "bntZv",
+                  "name": "Hex Badges",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "j7gVmJ",
+                      "name": "NETRUNNER Badge",
+                      "fill": "#241760B8",
+                      "stroke": "$acid",
+                      "strokeWidth": 1,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "j74UiJ",
+                          "name": "NETRUNNER Hex Mark",
+                          "rotation": 45,
+                          "fill": "$acid",
+                          "width": 10,
+                          "height": 10
+                        },
+                        {
+                          "type": "text",
+                          "id": "nBoq6",
+                          "name": "NETRUNNER Label",
+                          "fill": "$acid",
+                          "content": "NETRUNNER",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HWyEF",
+                      "name": "DISTOPIA Badge",
+                      "fill": "#241760B8",
+                      "stroke": "$crimson",
+                      "strokeWidth": 1,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "f7Riuz",
+                          "name": "DISTOPIA Hex Mark",
+                          "rotation": 45,
+                          "fill": "$crimson",
+                          "width": 10,
+                          "height": 10
+                        },
+                        {
+                          "type": "text",
+                          "id": "dWrbI",
+                          "name": "DISTOPIA Label",
+                          "fill": "$crimson",
+                          "content": "DISTOPIA",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U8WzN",
+                      "name": "AÇÃO Badge",
+                      "fill": "#241760B8",
+                      "stroke": "$magenta",
+                      "strokeWidth": 1,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "AY9g2",
+                          "name": "AÇÃO Hex Mark",
+                          "rotation": 45,
+                          "fill": "$magenta",
+                          "width": 10,
+                          "height": 10
+                        },
+                        {
+                          "type": "text",
+                          "id": "n2W6VB",
+                          "name": "AÇÃO Label",
+                          "fill": "$magenta",
+                          "content": "AÇÃO",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xu0S6",
+                  "name": "Rating Row",
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D853b",
+                      "name": "Rating Value",
+                      "fill": "$acid",
+                      "content": "9.4",
+                      "fontFamily": "$display",
+                      "fontSize": 44,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vvanw",
+                      "name": "Rating Caption",
+                      "fill": "$muted",
+                      "content": "/ 10  ·  MÉDIA DA COMUNIDADE",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FLHKo",
+                  "name": "Review Button",
+                  "fill": "#130F4000",
+                  "stroke": "$acid",
+                  "strokeWidth": 1,
+                  "padding": [
+                    14,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iUg1l",
+                      "name": "Review Label",
+                      "fill": "$acid",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 12,
+                      "fontWeight": "bold",
+                      "letterSpacing": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "cWY8C",
+              "x": 1100,
+              "y": 750,
+              "name": "Hero Pagination",
+              "fill": "$acid",
+              "content": "01 / 05 ————— >",
+              "fontFamily": "$mono",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "letterSpacing": 4
+            },
+            {
+              "type": "text",
+              "id": "rbT7m",
+              "x": 1360,
+              "y": 300,
+              "name": "Hero Vertical Mark",
+              "rotation": 90,
+              "fill": "#FFFFFF55",
+              "content": "SYSTEM // ARCHIVE 2077",
+              "fontFamily": "$mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 3
+            },
+            {
+              "type": "frame",
+              "id": "Az7yU",
+              "x": 64,
+              "y": 880,
+              "name": "Latest Records",
+              "width": 1312,
+              "height": 240,
+              "layout": "vertical",
+              "gap": 18,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w2ghi9",
+                  "name": "Records Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SDOYp",
+                      "name": "Records Title",
+                      "fill": "$text",
+                      "content": "ÚLTIMOS REGISTROS // LIVE FEED",
+                      "fontFamily": "$mono",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "C70IT5",
+                      "name": "Records Action",
+                      "fill": "$acid",
+                      "content": "+ NOVA AVALIAÇÃO",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i8iFxv",
+                  "name": "Records Row",
+                  "width": "fill_container",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Tb7VG",
+                      "name": "BLADE RUNNER 2049 Card",
+                      "width": 308,
+                      "height": 180,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 18,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Oa5mG",
+                          "name": "BLADE RUNNER 2049 Category",
+                          "fill": "$amber",
+                          "content": "▲ FILME",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "text",
+                          "id": "IMP9T",
+                          "name": "BLADE RUNNER 2049 Name",
+                          "fill": "$text",
+                          "content": "BLADE RUNNER 2049",
+                          "lineHeight": 1.05,
+                          "fontFamily": "$display",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MnC8X",
+                          "name": "BLADE RUNNER 2049 Score",
+                          "fill": "$muted",
+                          "content": "8.8 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fqiA7",
+                      "name": "GHOST IN THE SHELL Card",
+                      "width": 308,
+                      "height": 180,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 18,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CkUjO",
+                          "name": "GHOST IN THE SHELL Category",
+                          "fill": "$crimson",
+                          "content": "▲ ANIME",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "text",
+                          "id": "jyqzb",
+                          "name": "GHOST IN THE SHELL Name",
+                          "fill": "$text",
+                          "content": "GHOST IN THE SHELL",
+                          "lineHeight": 1.05,
+                          "fontFamily": "$display",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SZifR",
+                          "name": "GHOST IN THE SHELL Score",
+                          "fill": "$muted",
+                          "content": "9.1 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HvBWR",
+                      "name": "RUINER Card",
+                      "width": 308,
+                      "height": 180,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 18,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W4PCE",
+                          "name": "RUINER Category",
+                          "fill": "$magenta",
+                          "content": "▲ JOGO",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "text",
+                          "id": "mFvLR",
+                          "name": "RUINER Name",
+                          "fill": "$text",
+                          "content": "RUINER",
+                          "lineHeight": 1.05,
+                          "fontFamily": "$display",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OZ65Z",
+                          "name": "RUINER Score",
+                          "fill": "$muted",
+                          "content": "8.2 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iMFem",
+                      "name": "AKIRA Card",
+                      "width": 308,
+                      "height": 180,
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 18,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HG7SA",
+                          "name": "AKIRA Category",
+                          "fill": "$acid",
+                          "content": "▲ ANIME",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "text",
+                          "id": "tYXyG",
+                          "name": "AKIRA Name",
+                          "fill": "$text",
+                          "content": "AKIRA",
+                          "lineHeight": 1.05,
+                          "fontFamily": "$display",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qnx7U",
+                          "name": "AKIRA Score",
+                          "fill": "$muted",
+                          "content": "9.6 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "EDsgu",
+              "x": 64,
+              "y": 846,
+              "name": "Data Source Note",
+              "fill": "$acid",
+              "content": "▲ FONTE: BANCO DE DADOS // FILMES · ANIMES · JOGOS",
+              "fontFamily": "$mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 2.5
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uMeKi",
+          "x": 3080,
+          "y": 0,
+          "name": "Dashboard Telemetry",
+          "clip": true,
+          "width": 1440,
+          "height": 1060,
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            48,
+            64
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "t4ULoE",
+              "name": "Dashboard Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pXRMy",
+                  "name": "Dashboard Heading",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LyJhN",
+                      "name": "Dashboard Kicker",
+                      "fill": "$acid",
+                      "content": "// SYS.DASHBOARD / TELEMETRIA",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "JfrCD",
+                      "name": "Dashboard Title",
+                      "fill": "$text",
+                      "content": "MOST BELOVED WORKS.",
+                      "fontFamily": "$display",
+                      "fontSize": 40,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "wB3iw",
+                  "name": "Dashboard User",
+                  "fill": "$muted",
+                  "content": "OPERADOR: NETRUNNER_01   ▲  ONLINE",
+                  "fontFamily": "$mono",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "briZl",
+              "name": "KPI Row",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Kpf6I",
+                  "name": "OBRAS AVALIADAS KPI",
+                  "width": 248,
+                  "height": 132,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": 18,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Sj2zS",
+                      "name": "OBRAS AVALIADAS Label",
+                      "fill": "$muted",
+                      "content": "Evaluated works",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "YJiFK",
+                      "name": "OBRAS AVALIADAS Value",
+                      "fill": "$acid",
+                      "content": "12",
+                      "fontFamily": "$display",
+                      "fontSize": 38,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "xnhvt",
+                      "name": "OBRAS AVALIADAS Underline",
+                      "fill": "$acid",
+                      "width": 36,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SXZER",
+                  "name": "MÉDIA GERAL KPI",
+                  "width": 248,
+                  "height": 132,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": 18,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XpGNO",
+                      "name": "MÉDIA GERAL Label",
+                      "fill": "$muted",
+                      "content": "MÉDIA GERAL",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "U41uax",
+                      "name": "MÉDIA GERAL Value",
+                      "fill": "$amber",
+                      "content": "8.7",
+                      "fontFamily": "$display",
+                      "fontSize": 38,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "hyMKV",
+                      "name": "MÉDIA GERAL Underline",
+                      "fill": "$amber",
+                      "width": 36,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JUwNw",
+                  "name": "ANIMES KPI",
+                  "width": 248,
+                  "height": 132,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": 18,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZUtBx",
+                      "name": "ANIMES Label",
+                      "fill": "$muted",
+                      "content": "ANIMES",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q5l5aV",
+                      "name": "ANIMES Value",
+                      "fill": "$crimson",
+                      "content": "5",
+                      "fontFamily": "$display",
+                      "fontSize": 38,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "P947r",
+                      "name": "ANIMES Underline",
+                      "fill": "$crimson",
+                      "width": 36,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vPEhW",
+                  "name": "FILMES KPI",
+                  "width": 248,
+                  "height": 132,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": 18,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xACLL",
+                      "name": "FILMES Label",
+                      "fill": "$muted",
+                      "content": "FILMES",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "NHkiN",
+                      "name": "FILMES Value",
+                      "fill": "$magenta",
+                      "content": "4",
+                      "fontFamily": "$display",
+                      "fontSize": 38,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "u3Z17F",
+                      "name": "FILMES Underline",
+                      "fill": "$magenta",
+                      "width": 36,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LSUnq",
+                  "name": "JOGOS CYBERPUNK KPI",
+                  "width": 248,
+                  "height": 132,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": 18,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U0Mrs",
+                      "name": "JOGOS CYBERPUNK Label",
+                      "fill": "$muted",
+                      "content": "JOGOS CYBERPUNK",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "SisOR",
+                      "name": "JOGOS CYBERPUNK Value",
+                      "fill": "$acid",
+                      "content": "3",
+                      "fontFamily": "$display",
+                      "fontSize": 38,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "VeorV",
+                      "name": "JOGOS CYBERPUNK Underline",
+                      "fill": "$acid",
+                      "width": 36,
+                      "height": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "M5Zwmm",
+              "name": "Charts Row",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KA6Y2",
+                  "name": "Category Chart",
+                  "width": 646,
+                  "height": 310,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FSpjK",
+                      "name": "Category Chart Title",
+                      "fill": "$text",
+                      "content": "DISTRIBUIÇÃO POR CATEGORIA",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O1YB9u",
+                      "name": "Category Bars",
+                      "width": "fill_container",
+                      "height": 200,
+                      "gap": 26,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "e084m",
+                          "name": "ANIME Column",
+                          "height": 200,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "justifyContent": "end",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Gj6Hc",
+                              "name": "ANIME Count",
+                              "fill": "$crimson",
+                              "content": "05",
+                              "fontFamily": "$mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "E2mqN",
+                              "name": "ANIME Bar",
+                              "width": 96,
+                              "height": 140,
+                              "fill": "$crimson"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Z4rG6O",
+                              "name": "ANIME Tag",
+                              "fill": "$muted",
+                              "content": "ANIME",
+                              "fontFamily": "$mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s3Ft4m",
+                          "name": "FILME Column",
+                          "height": 200,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "justifyContent": "end",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JUUpy",
+                              "name": "FILME Count",
+                              "fill": "$magenta",
+                              "content": "04",
+                              "fontFamily": "$mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mjHx8",
+                              "name": "FILME Bar",
+                              "width": 96,
+                              "height": 120,
+                              "fill": "$magenta"
+                            },
+                            {
+                              "type": "text",
+                              "id": "achTq",
+                              "name": "FILME Tag",
+                              "fill": "$muted",
+                              "content": "FILME",
+                              "fontFamily": "$mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sKz3D",
+                          "name": "JOGO Column",
+                          "height": 200,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "justifyContent": "end",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rUzme",
+                              "name": "JOGO Count",
+                              "fill": "$acid",
+                              "content": "03",
+                              "fontFamily": "$mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "o7f6RA",
+                              "name": "JOGO Bar",
+                              "width": 96,
+                              "height": 90,
+                              "fill": "$acid"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BXHhN",
+                              "name": "JOGO Tag",
+                              "fill": "$muted",
+                              "content": "JOGO",
+                              "fontFamily": "$mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P1zEl",
+                  "name": "Score Chart",
+                  "width": 646,
+                  "height": 310,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D3uNuo",
+                      "name": "Score Chart Title",
+                      "fill": "$text",
+                      "content": "FAIXAS DE NOTA // SCAN",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x9dVc",
+                      "name": "9.0 – 10.0 Row",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Nadc2",
+                          "name": "9.0 – 10.0 Label",
+                          "fill": "$muted",
+                          "textGrowth": "fixed-width",
+                          "width": 88,
+                          "content": "9.0 – 10.0",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "a41GHY",
+                          "name": "9.0 – 10.0 Track",
+                          "width": 420,
+                          "height": 12,
+                          "fill": "$acid"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w1CCZ",
+                      "name": "8.0 – 8.9 Row",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z4CZ2",
+                          "name": "8.0 – 8.9 Label",
+                          "fill": "$muted",
+                          "textGrowth": "fixed-width",
+                          "width": 88,
+                          "content": "8.0 – 8.9",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "z0s8P",
+                          "name": "8.0 – 8.9 Track",
+                          "width": 330,
+                          "height": 12,
+                          "fill": "$amber"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TGOgD",
+                      "name": "7.0 – 7.9 Row",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ej7si",
+                          "name": "7.0 – 7.9 Label",
+                          "fill": "$muted",
+                          "textGrowth": "fixed-width",
+                          "width": 88,
+                          "content": "7.0 – 7.9",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lV4Nm",
+                          "name": "7.0 – 7.9 Track",
+                          "width": 190,
+                          "height": 12,
+                          "fill": "$crimson"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tj399",
+                      "name": "< 7.0 Row",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GRkaw",
+                          "name": "< 7.0 Label",
+                          "fill": "$muted",
+                          "textGrowth": "fixed-width",
+                          "width": 88,
+                          "content": "< 7.0",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cRHIw",
+                          "name": "< 7.0 Track",
+                          "width": 100,
+                          "height": 12,
+                          "fill": "$magenta"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xpXI9",
+              "name": "Review Management",
+              "width": "fill_container",
+              "fill": "$panel",
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 22,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FYN8v",
+                  "name": "Table Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n2NMMx",
+                      "name": "Table Title",
+                      "fill": "$text",
+                      "content": "REGISTROS DO OPERADOR",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "Sl1O1",
+                      "name": "Table Filters",
+                      "fill": "$acid",
+                      "content": "TODOS  /  ANIME  /  FILME  /  JOGO     ↗ EXCLUIR",
+                      "fontFamily": "$mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YKRss",
+                  "name": "CYBERPUNK: EDGERUNNERS Row",
+                  "width": "fill_container",
+                  "height": 38,
+                  "stroke": "#FFFFFF14",
+                  "strokeWidth": 1,
+                  "padding": [
+                    0,
+                    8
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ox4y9",
+                      "name": "CYBERPUNK: EDGERUNNERS Name",
+                      "fill": "$text",
+                      "content": "CYBERPUNK: EDGERUNNERS",
+                      "fontFamily": "$display",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "t7jO6X",
+                      "name": "CYBERPUNK: EDGERUNNERS Category",
+                      "fill": "$acid",
+                      "content": "ANIME",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "w0ydK0",
+                      "name": "CYBERPUNK: EDGERUNNERS Score",
+                      "fill": "$acid",
+                      "content": "9.4",
+                      "fontFamily": "$mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s26tDp",
+                      "name": "CYBERPUNK: EDGERUNNERS Date",
+                      "fill": "$muted",
+                      "content": "2026.11.28",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "v32z18",
+                      "name": "CYBERPUNK: EDGERUNNERS Delete",
+                      "fill": "$crimson",
+                      "content": "[ EXCLUIR ]",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "azobU",
+                  "name": "BLADE RUNNER 2049 Row",
+                  "width": "fill_container",
+                  "height": 38,
+                  "stroke": "#FFFFFF14",
+                  "strokeWidth": 1,
+                  "padding": [
+                    0,
+                    8
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e49Um",
+                      "name": "BLADE RUNNER 2049 Name",
+                      "fill": "$text",
+                      "content": "BLADE RUNNER 2049",
+                      "fontFamily": "$display",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s8ZWdy",
+                      "name": "BLADE RUNNER 2049 Category",
+                      "fill": "$amber",
+                      "content": "FILME",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "cU1Uz",
+                      "name": "BLADE RUNNER 2049 Score",
+                      "fill": "$amber",
+                      "content": "8.8",
+                      "fontFamily": "$mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bo8HH",
+                      "name": "BLADE RUNNER 2049 Date",
+                      "fill": "$muted",
+                      "content": "2026.11.26",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "v5Zhk",
+                      "name": "BLADE RUNNER 2049 Delete",
+                      "fill": "$crimson",
+                      "content": "[ EXCLUIR ]",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "uJLDR",
+                  "name": "CYBERPUNK 2077: PHANTOM LIBERTY Row",
+                  "width": "fill_container",
+                  "height": 38,
+                  "stroke": "#FFFFFF14",
+                  "strokeWidth": 1,
+                  "padding": [
+                    0,
+                    8
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KcCsV",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Name",
+                      "fill": "$text",
+                      "content": "CYBERPUNK 2077: PHANTOM LIBERTY",
+                      "fontFamily": "$display",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "O5jAX",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Category",
+                      "fill": "$magenta",
+                      "content": "JOGO",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "wqUOb",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Score",
+                      "fill": "$magenta",
+                      "content": "9.0",
+                      "fontFamily": "$mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "B6rhvi",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Date",
+                      "fill": "$muted",
+                      "content": "2026.11.22",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "aplHE",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Delete",
+                      "fill": "$crimson",
+                      "content": "[ EXCLUIR ]",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GhmmQ",
+                  "name": "AKIRA Row",
+                  "width": "fill_container",
+                  "height": 38,
+                  "stroke": "#FFFFFF14",
+                  "strokeWidth": 1,
+                  "padding": [
+                    0,
+                    8
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M79oN",
+                      "name": "AKIRA Name",
+                      "fill": "$text",
+                      "content": "AKIRA",
+                      "fontFamily": "$display",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g5qfCX",
+                      "name": "AKIRA Category",
+                      "fill": "$crimson",
+                      "content": "ANIME",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "c45PXD",
+                      "name": "AKIRA Score",
+                      "fill": "$crimson",
+                      "content": "9.6",
+                      "fontFamily": "$mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Z43oFt",
+                      "name": "AKIRA Date",
+                      "fill": "$muted",
+                      "content": "2026.11.18",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "ia8XN",
+                      "name": "AKIRA Delete",
+                      "fill": "$crimson",
+                      "content": "[ EXCLUIR ]",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "f1Ike",
+              "layoutPosition": "absolute",
+              "x": 64,
+              "y": 128,
+              "name": "Data Source Note",
+              "fill": "$acid",
+              "content": "▲ DADOS DE FILMES, ANIMES E JOGOS CARREGADOS DO BANCO DE DADOS",
+              "fontFamily": "$mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 2.5
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KO1wB",
+          "x": 4620,
+          "y": 0,
+          "name": "Registrar Avaliação",
+          "clip": true,
+          "width": 1440,
+          "height": 1140,
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            64
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "F5PqUv",
+              "name": "Register Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "r0IZ4g",
+                  "name": "Register Heading",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RTbsH",
+                      "name": "Register Kicker",
+                      "fill": "$magenta",
+                      "content": "// SYS.INPUT / NOVO REGISTRO",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "vjtDz",
+                      "name": "Register Title",
+                      "fill": "$text",
+                      "content": "REGISTRAR AVALIAÇÃO",
+                      "fontFamily": "$display",
+                      "fontSize": 40,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "vSMOL",
+                  "name": "Register Status",
+                  "fill": "$muted",
+                  "content": "▲ FORMULÁRIO ATIVO / 07 CAMPOS",
+                  "fontFamily": "$mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nGBtH",
+              "name": "Form Grid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CcMZx",
+                  "name": "Form Fields",
+                  "width": 796,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PDz1h",
+                      "name": "TÍTULO DA OBRA Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yYdRe",
+                          "name": "TÍTULO DA OBRA Label",
+                          "fill": "$muted",
+                          "content": "TÍTULO DA OBRA",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yx1a8",
+                          "name": "TÍTULO DA OBRA Input",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$panel",
+                          "stroke": "$line",
+                          "strokeWidth": 1,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XyDzP",
+                              "name": "TÍTULO DA OBRA Value",
+                              "fill": "$text",
+                              "content": "CYBERPUNK: EDGERUNNERS",
+                              "fontFamily": "$mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i58rQ",
+                      "name": "ANO DE LANÇAMENTO Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uNYVL",
+                          "name": "ANO DE LANÇAMENTO Label",
+                          "fill": "$muted",
+                          "content": "ANO DE LANÇAMENTO",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uXxdz",
+                          "name": "ANO DE LANÇAMENTO Input",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$panel",
+                          "stroke": "$line",
+                          "strokeWidth": 1,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Xy3Lq",
+                              "name": "ANO DE LANÇAMENTO Value",
+                              "fill": "$text",
+                              "content": "2022",
+                              "fontFamily": "$mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eB4gA",
+                      "name": "ESTÚDIO / DESENVOLVEDORA Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KZWJH",
+                          "name": "ESTÚDIO / DESENVOLVEDORA Label",
+                          "fill": "$muted",
+                          "content": "ESTÚDIO / DESENVOLVEDORA",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p2GrUQ",
+                          "name": "ESTÚDIO / DESENVOLVEDORA Input",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$panel",
+                          "stroke": "$line",
+                          "strokeWidth": 1,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aLIRw",
+                              "name": "ESTÚDIO / DESENVOLVEDORA Value",
+                              "fill": "$text",
+                              "content": "TRIGGER",
+                              "fontFamily": "$mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "apKTV",
+                      "name": "URL DA CAPA Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yDVOH",
+                          "name": "URL DA CAPA Label",
+                          "fill": "$muted",
+                          "content": "URL DA CAPA",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GdZ4O",
+                          "name": "URL DA CAPA Input",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$panel",
+                          "stroke": "$line",
+                          "strokeWidth": 1,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vvBaJ",
+                              "name": "URL DA CAPA Value",
+                              "fill": "$text",
+                              "content": "/assets/edgerunners.jpg",
+                              "fontFamily": "$mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C2OSL",
+                      "name": "Category Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rmMtv",
+                          "name": "Category Label",
+                          "fill": "$muted",
+                          "content": "CATEGORIA",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M5HKQ",
+                          "name": "Category Options",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "PgA7B",
+                              "name": "ANIME Option",
+                              "fill": "$magenta",
+                              "stroke": "$magenta",
+                              "strokeWidth": 1,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "atpbF",
+                                  "name": "ANIME Label",
+                                  "fill": "#FFFFFF",
+                                  "content": "ANIME",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "dXkbV",
+                              "name": "FILME Option",
+                              "fill": "$panel",
+                              "stroke": "$line",
+                              "strokeWidth": 1,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "N26ZHi",
+                                  "name": "FILME Label",
+                                  "fill": "$muted",
+                                  "content": "FILME",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "OdJGe",
+                              "name": "JOGO CYBERPUNK Option",
+                              "fill": "$panel",
+                              "stroke": "$line",
+                              "strokeWidth": 1,
+                              "padding": [
+                                12,
+                                16
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kzgUZ",
+                                  "name": "JOGO CYBERPUNK Label",
+                                  "fill": "$muted",
+                                  "content": "JOGO CYBERPUNK",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eEutO",
+                      "name": "Score Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XBwsP",
+                          "name": "Score Label",
+                          "fill": "$muted",
+                          "content": "NOTA // 0.0 — 10.0",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SSc0D",
+                          "name": "Score Slider",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "gbVv5",
+                              "name": "Slider Track",
+                              "width": 660,
+                              "height": 6,
+                              "fill": "$magenta"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jnbLL",
+                              "name": "Slider Value",
+                              "fill": "$magenta",
+                              "content": "9.4",
+                              "fontFamily": "$display",
+                              "fontSize": 24,
+                              "fontWeight": "bold"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I1wRSX",
+                      "name": "Badge Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 9,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rJzD8",
+                          "name": "Badge Label",
+                          "fill": "$muted",
+                          "content": "BADGES HEXAGONAIS",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FQkaN",
+                          "name": "Badge Options",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Faxzg",
+                              "name": "NETRUNNER Badge Option",
+                              "fill": "#C724B122",
+                              "stroke": "$magenta",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "deOON",
+                                  "name": "NETRUNNER Hex",
+                                  "rotation": 45,
+                                  "fill": "$magenta",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xgP8G",
+                                  "name": "NETRUNNER Text",
+                                  "fill": "$magenta",
+                                  "content": "NETRUNNER",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vuMsG",
+                              "name": "DISTOPIA Badge Option",
+                              "fill": "#C724B122",
+                              "stroke": "$magenta",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "U6QEL1",
+                                  "name": "DISTOPIA Hex",
+                                  "rotation": 45,
+                                  "fill": "$magenta",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fUfsv",
+                                  "name": "DISTOPIA Text",
+                                  "fill": "$magenta",
+                                  "content": "DISTOPIA",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jEDYU",
+                              "name": "MECHA Badge Option",
+                              "fill": "$panel",
+                              "stroke": "$line",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "YdUFC",
+                                  "name": "MECHA Hex",
+                                  "rotation": 45,
+                                  "fill": "$muted",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "U3fYtx",
+                                  "name": "MECHA Text",
+                                  "fill": "$muted",
+                                  "content": "MECHA",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "y3K4rH",
+                              "name": "NOIR Badge Option",
+                              "fill": "$panel",
+                              "stroke": "$line",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "FssyE",
+                                  "name": "NOIR Hex",
+                                  "rotation": 45,
+                                  "fill": "$muted",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "aNa9w",
+                                  "name": "NOIR Text",
+                                  "fill": "$muted",
+                                  "content": "NOIR",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FxHZs",
+                              "name": "AÇÃO Badge Option",
+                              "fill": "$panel",
+                              "stroke": "$line",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "x9zJ2",
+                                  "name": "AÇÃO Hex",
+                                  "rotation": 45,
+                                  "fill": "$muted",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "v3fTj",
+                                  "name": "AÇÃO Text",
+                                  "fill": "$muted",
+                                  "content": "AÇÃO",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L9g9O",
+                      "name": "Review Field",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L0Ugs",
+                          "name": "Review Label",
+                          "fill": "$muted",
+                          "content": "REVIEW COMPLETA",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XDMyG",
+                          "name": "Review Input",
+                          "width": "fill_container",
+                          "height": 96,
+                          "fill": "$panel",
+                          "stroke": "$line",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tYQBQ",
+                              "name": "Review Placeholder",
+                              "fill": "$muted",
+                              "textGrowth": "fixed-width",
+                              "width": 740,
+                              "content": "Escreva sua análise técnica aqui...",
+                              "fontFamily": "$mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LOxEz",
+                  "name": "Preview Panel",
+                  "width": 492,
+                  "height": 854,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ERCfB",
+                      "name": "Cover Preview",
+                      "width": 452,
+                      "height": 420,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "d8m1wI",
+                          "name": "Preview Category",
+                          "fill": "$acid",
+                          "content": "▲ ANIME // 2022",
+                          "fontFamily": "$mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 3
+                        },
+                        {
+                          "type": "text",
+                          "id": "z3K6N4",
+                          "name": "Preview Title",
+                          "fill": "$text",
+                          "content": "CYBERPUNK EDGERUNNERS",
+                          "lineHeight": 1,
+                          "fontFamily": "$display",
+                          "fontSize": 28,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "QEJqa",
+                      "name": "Preview Meta",
+                      "fill": "$muted",
+                      "content": "STATUS: CONCLUÍDO    NOTA: 9.4 / 10",
+                      "fontFamily": "$mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sMcyE",
+                      "name": "Save Button",
+                      "width": "fill_container",
+                      "height": 52,
+                      "fill": "$magenta",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PhKeZ",
+                          "name": "Save Label",
+                          "fill": "#FFFFFF",
+                          "content": "TRANSMITIR REGISTRO  →",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "bold",
+                          "letterSpacing": 3
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "YQUL2",
+                      "name": "Save Hint",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 440,
+                      "content": "▲ FILMES, ANIMES E JOGOS SERÃO CARREGADOS DO BANCO DE DADOS",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dA73K",
+          "x": 6160,
+          "y": 0,
+          "name": "Reviews Catalog",
+          "clip": true,
+          "width": 1440,
+          "height": 1080,
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            64
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "WQp9f",
+              "name": "Reviews Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jphBO",
+                  "name": "Reviews Heading",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "otQN5",
+                      "name": "Reviews Kicker",
+                      "fill": "$crimson",
+                      "content": "// ARCHIVE.REVIEWS / CATÁLOGO",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "jquVC",
+                      "name": "Reviews Title",
+                      "fill": "$text",
+                      "content": "REVIEWS // ARQUIVO NEGRO",
+                      "fontFamily": "$display",
+                      "fontSize": 40,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "gzIG3",
+                  "name": "Reviews Count",
+                  "fill": "$muted",
+                  "content": "12 REGISTROS INDEXADOS",
+                  "fontFamily": "$mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qdjlR",
+              "name": "Filter Bar",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "$panel",
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AAmYC",
+                  "name": "Filter Tabs",
+                  "gap": 18,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RZMQg",
+                      "name": "TODOS Tab",
+                      "fill": "$crimson",
+                      "stroke": "$crimson",
+                      "strokeWidth": 1,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ot71a",
+                          "name": "TODOS Tab Label",
+                          "fill": "#FFFFFF",
+                          "content": "TODOS",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MEDFO",
+                      "name": "ANIMES CYBERPUNK Tab",
+                      "fill": "#FFFFFF00",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GoFtB",
+                          "name": "ANIMES CYBERPUNK Tab Label",
+                          "fill": "#FFFFFF",
+                          "content": "ANIMES CYBERPUNK",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DdKFW",
+                      "name": "JOGOS CYBERPUNK Tab",
+                      "fill": "#FFFFFF00",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NBw38",
+                          "name": "JOGOS CYBERPUNK Tab Label",
+                          "fill": "#FFFFFF",
+                          "content": "JOGOS CYBERPUNK",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sXwqq",
+                      "name": "FILMES Tab",
+                      "fill": "#FFFFFF00",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iNuqQ",
+                          "name": "FILMES Tab Label",
+                          "fill": "#FFFFFF",
+                          "content": "FILMES",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "VCoAx",
+                  "name": "Search + Sort",
+                  "fill": "$muted",
+                  "content": "⌕  PESQUISAR TÍTULO / TAG       ORDENAR: MAIOR NOTA ▾",
+                  "fontFamily": "$mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oBUO0",
+              "name": "Reviews Row One",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ysnCK",
+                  "name": "CYBERPUNK: EDGERUNNERS Review Card",
+                  "width": 424,
+                  "height": 396,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RRTki",
+                      "name": "CYBERPUNK: EDGERUNNERS Thumbnail",
+                      "width": 396,
+                      "height": 186,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W4Sl7O",
+                          "name": "CYBERPUNK: EDGERUNNERS Score Badge",
+                          "fill": "$acid",
+                          "content": "9.4",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R7xDx",
+                      "name": "CYBERPUNK: EDGERUNNERS Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ivlyR",
+                          "name": "CYBERPUNK: EDGERUNNERS Category",
+                          "fill": "$acid",
+                          "content": "▲ ANIME",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "vzaqw",
+                          "name": "CYBERPUNK: EDGERUNNERS Score Text",
+                          "fill": "$muted",
+                          "content": "9.4 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "wxHFo",
+                      "name": "CYBERPUNK: EDGERUNNERS Name",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "CYBERPUNK: EDGERUNNERS",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$display",
+                      "fontSize": 19,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Fm3EJ",
+                      "name": "CYBERPUNK: EDGERUNNERS Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "Uma explosão visual que traduz a pulsação de Night City em doze minutos de adrenaline pura.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$display",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h2f0vN",
+                      "name": "CYBERPUNK: EDGERUNNERS Read More",
+                      "fill": "$acid",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cjLrm",
+                  "name": "GHOST IN THE SHELL Review Card",
+                  "width": 424,
+                  "height": 396,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y4QqOo",
+                      "name": "GHOST IN THE SHELL Thumbnail",
+                      "width": 396,
+                      "height": 186,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "AvScN",
+                          "name": "GHOST IN THE SHELL Score Badge",
+                          "fill": "$crimson",
+                          "content": "9.1",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kV1x2",
+                      "name": "GHOST IN THE SHELL Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "t9b8dW",
+                          "name": "GHOST IN THE SHELL Category",
+                          "fill": "$crimson",
+                          "content": "▲ ANIME",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "G05ATY",
+                          "name": "GHOST IN THE SHELL Score Text",
+                          "fill": "$muted",
+                          "content": "9.1 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "B39zQ",
+                      "name": "GHOST IN THE SHELL Name",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "GHOST IN THE SHELL",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$display",
+                      "fontSize": 19,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XVGGv",
+                      "name": "GHOST IN THE SHELL Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "A câmera observa a identidade como um arquivo corruptível; Stillness e城市的 silence.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$display",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aIeCB",
+                      "name": "GHOST IN THE SHELL Read More",
+                      "fill": "$crimson",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HgPoK",
+                  "name": "CYBERPUNK 2077: PHANTOM LIBERTY Review Card",
+                  "width": 424,
+                  "height": 396,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bCSc5",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Thumbnail",
+                      "width": 396,
+                      "height": 186,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nzD3F",
+                          "name": "CYBERPUNK 2077: PHANTOM LIBERTY Score Badge",
+                          "fill": "$magenta",
+                          "content": "9.0",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DfGok",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "enNrx",
+                          "name": "CYBERPUNK 2077: PHANTOM LIBERTY Category",
+                          "fill": "$magenta",
+                          "content": "▲ JOGO",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "vROWO",
+                          "name": "CYBERPUNK 2077: PHANTOM LIBERTY Score Text",
+                          "fill": "$muted",
+                          "content": "9.0 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "e8spJk",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Name",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "CYBERPUNK 2077: PHANTOM LIBERTY",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$display",
+                      "fontSize": 19,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iCzRa",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "A expansão finalmente entrega a tensão política que o universo prometia desde o início.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$display",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "D0HGsj",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Read More",
+                      "fill": "$magenta",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jzgTh",
+              "name": "Reviews Row Two",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "y80vvm",
+                  "name": "BLADE RUNNER 2049 Review Card",
+                  "width": 424,
+                  "height": 396,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DXnlu",
+                      "name": "BLADE RUNNER 2049 Thumbnail",
+                      "width": 396,
+                      "height": 186,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "akPEC",
+                          "name": "BLADE RUNNER 2049 Score Badge",
+                          "fill": "$amber",
+                          "content": "8.8",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UBMi3",
+                      "name": "BLADE RUNNER 2049 Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "K94B9",
+                          "name": "BLADE RUNNER 2049 Category",
+                          "fill": "$amber",
+                          "content": "▲ FILME",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "r8CqDP",
+                          "name": "BLADE RUNNER 2049 Score Text",
+                          "fill": "$muted",
+                          "content": "8.8 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "t3mK4X",
+                      "name": "BLADE RUNNER 2049 Name",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "BLADE RUNNER 2049",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$display",
+                      "fontSize": 19,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "idOW2",
+                      "name": "BLADE RUNNER 2049 Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "Villeneuve transforma neon e poeira em uma meditação sobre memória e humanidade.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$display",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WrAbu",
+                      "name": "BLADE RUNNER 2049 Read More",
+                      "fill": "$amber",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bzGLg",
+                  "name": "AKIRA Review Card",
+                  "width": 424,
+                  "height": 396,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kOTqU",
+                      "name": "AKIRA Thumbnail",
+                      "width": 396,
+                      "height": 186,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "En6NY",
+                          "name": "AKIRA Score Badge",
+                          "fill": "$acid",
+                          "content": "9.6",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N4Hi2",
+                      "name": "AKIRA Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Accap",
+                          "name": "AKIRA Category",
+                          "fill": "$acid",
+                          "content": "▲ ANIME",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "U2mrWJ",
+                          "name": "AKIRA Score Text",
+                          "fill": "$muted",
+                          "content": "9.6 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "JrqEv",
+                      "name": "AKIRA Name",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "AKIRA",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$display",
+                      "fontSize": 19,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DTDSh",
+                      "name": "AKIRA Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "O blueprint de toda a estética cyberpunk: animação brutal e cidade em colapso.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$display",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YfD9k",
+                      "name": "AKIRA Read More",
+                      "fill": "$acid",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KG8wG",
+                  "name": "RUINER Review Card",
+                  "width": 424,
+                  "height": 396,
+                  "fill": "$panel",
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GpCRr",
+                      "name": "RUINER Thumbnail",
+                      "width": 396,
+                      "height": 186,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "mode": "cover"
+                      },
+                      "layout": "vertical",
+                      "padding": 12,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wtS7B",
+                          "name": "RUINER Score Badge",
+                          "fill": "$magenta",
+                          "content": "8.2",
+                          "fontFamily": "$mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eyhbE",
+                      "name": "RUINER Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bhTeJ",
+                          "name": "RUINER Category",
+                          "fill": "$magenta",
+                          "content": "▲ JOGO",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "IBLaH",
+                          "name": "RUINER Score Text",
+                          "fill": "$muted",
+                          "content": "8.2 / 10",
+                          "fontFamily": "$mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "V6xxPi",
+                      "name": "RUINER Name",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "RUINER",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$display",
+                      "fontSize": 19,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J8Gxav",
+                      "name": "RUINER Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": 396,
+                      "content": "Violência pixelada e trilha industrial em um inferno de concreto sem misericórdia.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$display",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DLKk2",
+                      "name": "RUINER Read More",
+                      "fill": "$magenta",
+                      "content": "VER REVIEW  →",
+                      "fontFamily": "$mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VQbqe",
+          "x": 7700,
+          "y": 0,
+          "name": "Feed Network Log",
+          "clip": true,
+          "width": 1440,
+          "height": 1080,
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            64
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "zmwSM",
+              "name": "Feed Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "V6lAaY",
+                  "name": "Feed Heading",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OUetM",
+                      "name": "Feed Kicker",
+                      "fill": "$amber",
+                      "content": "// NETWORK.LOG / TRANSMISSÕES",
+                      "fontFamily": "$mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "seKPg",
+                      "name": "Feed Title",
+                      "fill": "$text",
+                      "content": "FEED DE AVALIAÇÕES",
+                      "fontFamily": "$display",
+                      "fontSize": 40,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "e5mj3h",
+                  "name": "Feed Live",
+                  "fill": "$acid",
+                  "content": "● LIVE / 12 TRANSMISSÕES",
+                  "fontFamily": "$mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h7cpfk",
+              "name": "Feed Timeline",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nJdOK",
+                  "name": "Timeline Rail",
+                  "width": 36,
+                  "layout": "vertical",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "cgBeA",
+                      "name": "Rail Node 0",
+                      "rotation": 45,
+                      "fill": "$amber",
+                      "width": 8,
+                      "height": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Klhkv",
+                      "name": "Rail Line 0",
+                      "width": 1,
+                      "height": 220,
+                      "fill": "#FFFFFF24"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "N8oWY0",
+                      "name": "Rail Node 1",
+                      "rotation": 45,
+                      "fill": "$amber",
+                      "width": 8,
+                      "height": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IaPlQ",
+                      "name": "Rail Line 1",
+                      "width": 1,
+                      "height": 220,
+                      "fill": "#FFFFFF24"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "vcgS6",
+                      "name": "Rail Node 2",
+                      "rotation": 45,
+                      "fill": "$amber",
+                      "width": 8,
+                      "height": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DH250",
+                      "name": "Rail Line 2",
+                      "width": 1,
+                      "height": 220,
+                      "fill": "#FFFFFF24"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C4kyES",
+                  "name": "Feed Items",
+                  "width": 1240,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iqkHX",
+                      "name": "CYBERPUNK: EDGERUNNERS Feed Item",
+                      "width": "fill_container",
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MSAb4",
+                          "name": "CYBERPUNK: EDGERUNNERS Feed Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "qKeu9",
+                              "name": "NETRUNNER_01 Identity",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "bZmmN",
+                                  "name": "NETRUNNER_01 Avatar",
+                                  "rotation": 45,
+                                  "fill": "$acid",
+                                  "width": 28,
+                                  "height": 28
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TXmeC",
+                                  "name": "NETRUNNER_01 Nick",
+                                  "fill": "$text",
+                                  "content": "@NETRUNNER_01",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "M8xNC",
+                              "name": "CYBERPUNK: EDGERUNNERS Timestamp",
+                              "fill": "$muted",
+                              "content": "2026-11-28 // 23:41:07",
+                              "fontFamily": "$mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Or8Mo",
+                          "name": "CYBERPUNK: EDGERUNNERS Feed Body",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "xBWZP",
+                              "name": "CYBERPUNK: EDGERUNNERS Thumb",
+                              "width": 120,
+                              "height": 88,
+                              "fill": "$acid"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "E0u5SB",
+                              "name": "CYBERPUNK: EDGERUNNERS Feed Text Group",
+                              "width": 1060,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "faI7U",
+                                  "name": "CYBERPUNK: EDGERUNNERS Labels",
+                                  "gap": 14,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "J8odNq",
+                                      "name": "CYBERPUNK: EDGERUNNERS Feed Cat",
+                                      "fill": "$acid",
+                                      "content": "▲ ANIME",
+                                      "fontFamily": "$mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": 2
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "lR8ub",
+                                      "name": "CYBERPUNK: EDGERUNNERS Feed Title",
+                                      "fill": "$text",
+                                      "content": "CYBERPUNK: EDGERUNNERS",
+                                      "fontFamily": "$display",
+                                      "fontSize": 17,
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "F23q8",
+                                      "name": "CYBERPUNK: EDGERUNNERS Feed Score",
+                                      "fill": "$acid",
+                                      "content": "9.4 / 10",
+                                      "fontFamily": "$mono",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "NX82w",
+                                  "name": "CYBERPUNK: EDGERUNNERS Feed Review",
+                                  "fill": "$muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": 1040,
+                                  "content": "A animação não desacelera: cada quadro é um golpe de neon e ruído. Edgerunners é o retrato mais honesto da violência urbana já feito em anime.",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "$display",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L0H8u",
+                          "name": "CYBERPUNK: EDGERUNNERS Actions",
+                          "width": "fill_container",
+                          "gap": 18,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "v7Pfd",
+                              "name": "CYBERPUNK: EDGERUNNERS Upvote",
+                              "fill": "$acid",
+                              "content": "▲ UPVOTE  128",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "P1fiC",
+                              "name": "CYBERPUNK: EDGERUNNERS Comment",
+                              "fill": "$muted",
+                              "content": "⌕ COMENTÁRIOS  14",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "tv8Y7",
+                              "name": "CYBERPUNK: EDGERUNNERS Input",
+                              "fill": "#FFFFFF55",
+                              "content": "ADICIONAR COMENTÁRIO...",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t0Szn",
+                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Item",
+                      "width": "fill_container",
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pg5EK",
+                          "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "a42rv",
+                              "name": "GHOST_07 Identity",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "s6oX8K",
+                                  "name": "GHOST_07 Avatar",
+                                  "rotation": 45,
+                                  "fill": "$magenta",
+                                  "width": 28,
+                                  "height": 28
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "YJfKy",
+                                  "name": "GHOST_07 Nick",
+                                  "fill": "$text",
+                                  "content": "@GHOST_07",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ox2xs",
+                              "name": "CYBERPUNK 2077: PHANTOM LIBERTY Timestamp",
+                              "fill": "$muted",
+                              "content": "2026-11-27 // 19:12:55",
+                              "fontFamily": "$mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UgRu2",
+                          "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Body",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "uVXQ0",
+                              "name": "CYBERPUNK 2077: PHANTOM LIBERTY Thumb",
+                              "width": 120,
+                              "height": 88,
+                              "fill": "$magenta"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "OOAIf",
+                              "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Text Group",
+                              "width": 1060,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "f0zsA",
+                                  "name": "CYBERPUNK 2077: PHANTOM LIBERTY Labels",
+                                  "gap": 14,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "RWwzR",
+                                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Cat",
+                                      "fill": "$magenta",
+                                      "content": "▲ JOGO",
+                                      "fontFamily": "$mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": 2
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "UKxI0",
+                                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Title",
+                                      "fill": "$text",
+                                      "content": "CYBERPUNK 2077: PHANTOM LIBERTY",
+                                      "fontFamily": "$display",
+                                      "fontSize": 17,
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "tp6Qk",
+                                      "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Score",
+                                      "fill": "$magenta",
+                                      "content": "9.0 / 10",
+                                      "fontFamily": "$mono",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "UEbJ9",
+                                  "name": "CYBERPUNK 2077: PHANTOM LIBERTY Feed Review",
+                                  "fill": "$muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": 1040,
+                                  "content": "Dogtown finalmente tem peso político. A escrita é mais contida e o ambiente parece vivo, com decisões que realmente mudam o tom da história.",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "$display",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "a2sZq6",
+                          "name": "CYBERPUNK 2077: PHANTOM LIBERTY Actions",
+                          "width": "fill_container",
+                          "gap": 18,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "onvB8",
+                              "name": "CYBERPUNK 2077: PHANTOM LIBERTY Upvote",
+                              "fill": "$acid",
+                              "content": "▲ UPVOTE  128",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "h2Lfsa",
+                              "name": "CYBERPUNK 2077: PHANTOM LIBERTY Comment",
+                              "fill": "$muted",
+                              "content": "⌕ COMENTÁRIOS  14",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "dTLck",
+                              "name": "CYBERPUNK 2077: PHANTOM LIBERTY Input",
+                              "fill": "#FFFFFF55",
+                              "content": "ADICIONAR COMENTÁRIO...",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "G0R7l",
+                      "name": "BLADE RUNNER 2049 Feed Item",
+                      "width": "fill_container",
+                      "fill": "$panel",
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nox5R",
+                          "name": "BLADE RUNNER 2049 Feed Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "WDrov",
+                              "name": "CLINIC_09 Identity",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "rb1Hp",
+                                  "name": "CLINIC_09 Avatar",
+                                  "rotation": 45,
+                                  "fill": "$amber",
+                                  "width": 28,
+                                  "height": 28
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "RsB8W",
+                                  "name": "CLINIC_09 Nick",
+                                  "fill": "$text",
+                                  "content": "@CLINIC_09",
+                                  "fontFamily": "$mono",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Wxe6U",
+                              "name": "BLADE RUNNER 2049 Timestamp",
+                              "fill": "$muted",
+                              "content": "2026-11-26 // 08:03:19",
+                              "fontFamily": "$mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "u8ZFR",
+                          "name": "BLADE RUNNER 2049 Feed Body",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "wewza",
+                              "name": "BLADE RUNNER 2049 Thumb",
+                              "width": 120,
+                              "height": 88,
+                              "fill": "$amber"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mYxcU",
+                              "name": "BLADE RUNNER 2049 Feed Text Group",
+                              "width": 1060,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "QcKtP",
+                                  "name": "BLADE RUNNER 2049 Labels",
+                                  "gap": 14,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "AvgC6",
+                                      "name": "BLADE RUNNER 2049 Feed Cat",
+                                      "fill": "$amber",
+                                      "content": "▲ FILME",
+                                      "fontFamily": "$mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": 2
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "JhqKO",
+                                      "name": "BLADE RUNNER 2049 Feed Title",
+                                      "fill": "$text",
+                                      "content": "BLADE RUNNER 2049",
+                                      "fontFamily": "$display",
+                                      "fontSize": 17,
+                                      "fontWeight": "bold"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "pt9TC",
+                                      "name": "BLADE RUNNER 2049 Feed Score",
+                                      "fill": "$amber",
+                                      "content": "8.8 / 10",
+                                      "fontFamily": "$mono",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "qC8vQ",
+                                  "name": "BLADE RUNNER 2049 Feed Review",
+                                  "fill": "$muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": 1040,
+                                  "content": "Uma obra de paciência. A fotografia engole o espectador e a trilha faz o silêncio pesar mais que qualquer diálogo.",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "$display",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "syoON",
+                          "name": "BLADE RUNNER 2049 Actions",
+                          "width": "fill_container",
+                          "gap": 18,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "q78A8B",
+                              "name": "BLADE RUNNER 2049 Upvote",
+                              "fill": "$acid",
+                              "content": "▲ UPVOTE  128",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "szMhc",
+                              "name": "BLADE RUNNER 2049 Comment",
+                              "fill": "$muted",
+                              "content": "⌕ COMENTÁRIOS  14",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "I0jtR",
+                              "name": "BLADE RUNNER 2049 Input",
+                              "fill": "#FFFFFF55",
+                              "content": "ADICIONAR COMENTÁRIO...",
+                              "fontFamily": "$mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#130F40"
+    },
+    "panel": {
+      "type": "color",
+      "value": "#1D1252"
+    },
+    "text": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "muted": {
+      "type": "color",
+      "value": "#B3A1D6"
+    },
+    "acid": {
+      "type": "color",
+      "value": "#FF7EE3"
+    },
+    "crimson": {
+      "type": "color",
+      "value": "#C724B1"
+    },
+    "magenta": {
+      "type": "color",
+      "value": "#B06BE0"
+    },
+    "amber": {
+      "type": "color",
+      "value": "#FF5ECB"
+    },
+    "display": {
+      "type": "string",
+      "value": "Space Grotesk"
+    },
+    "mono": {
+      "type": "string",
+      "value": "JetBrains Mono"
+    },
+    "line": {
+      "type": "color",
+      "value": "#582A86"
+    }
+  },
+  "fileToken": "3214695a-beae-42be-9b68-5881480a0816"
+}
